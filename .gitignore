@@ -1,0 +1,36 @@
+# =========================
+# Laravel Backend (lms-backend)
+# =========================
+lms-backend/vendor/
+lms-backend/node_modules/
+lms-backend/public/storage
+lms-backend/storage/
+lms-backend/bootstrap/cache/
+lms-backend/.env
+lms-backend/.env.*
+lms-backend/.phpunit.result.cache
+lms-backend/.DS_Store
+lms-backend/Thumbs.db
+
+# =========================
+# React Frontend (lms-frontend)
+# =========================
+lms-frontend/node_modules/
+lms-frontend/build/
+lms-frontend/.env
+lms-frontend/.env.local
+lms-frontend/.DS_Store
+lms-frontend/Thumbs.db
+
+# =========================
+# Global OS / IDE Files
+# =========================
+.idea/
+.vscode/
+*.log
+.DS_Store
+Thumbs.db
+*.cache
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
